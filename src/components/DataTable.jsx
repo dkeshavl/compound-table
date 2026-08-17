@@ -97,7 +97,8 @@ function DataTableBody() {
   }
 
   return (
-    <table className="w-full text-left text-sm">
+    <div className="overflow-x-auto scrollbar-hide">
+     <table className="w-full min-w-[600px] text-left text-sm">
       <thead className="border-b border-neutral-800 bg-neutral-900 text-xs uppercase text-neutral-500">
         <tr>
           <th className="px-6 py-3 font-medium">Name</th>
@@ -127,6 +128,7 @@ function DataTableBody() {
         ))}
       </tbody>
     </table>
+    </div>
   );
 }
 
